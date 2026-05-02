@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LoginSystem</string>
+    <string name="right_button" />
+    <string name="attendance">Attendance</string>
+</resources>

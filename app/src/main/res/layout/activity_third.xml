@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:shrinkColumns="0"
+    android:stretchColumns="*"
+    >
+
+
+    <ImageView
+        android:id="@+id/topImage"
+        android:layout_marginLeft="25dp"
+        android:layout_marginRight="25dp"
+        android:layout_width="0dp"
+        android:layout_height="150dp"
+        android:contentDescription="Top Image"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/s"/>
+
+
+    <TextView
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="15dp"
+        android:text="Jamal Hossain \nId:568-4555-36 \nDepartment: Development"
+        android:layout_width="wrap_content"
+        android:drawableStart="@drawable/person"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:layout_height="wrap_content" />
+
+    <ImageButton
+        android:layout_marginTop="10dp"
+        android:id="@+id/rightImageButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/right_button"
+        android:background="#FF0000FF" />
+
+
+    <Button
+        android:id="@+id/creatNewButtonId"
+        android:text="Create New"
+        android:textColor="#FFFFFFFF"
+        android:textSize="20sp"
+        android:layout_width="80dp"
+        android:layout_height="60dp"
+        android:background="@drawable/buttonshape"
+        android:shadowColor="#FFFFFFFF"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="5"
+        />
+
+
+    <TableRow
+        android:id="@+id/titleRowId"
+        android:layout_marginTop="20dp" >
+
+        <TextView
+
+            android:layout_span="3"
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:text="Attendence Report: Jan, 2026" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="20dp"
+        android:id="@+id/headerId"
+        android:background="#AAA1F7"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Date"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Time"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Status"
+            android:height="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="5dp"
+        android:id="@+id/row3Id"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-01"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="9:30"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Present"
+            android:height="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="20dp"
+        android:id="@+id/row4Id"
+        android:background="#AAA1F7"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-02"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="9:10"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Late"
+            android:height="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="5dp"
+        android:id="@+id/row5Id"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-03"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="00:00"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Absent"
+            android:height="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="20dp"
+        android:id="@+id/row6Id"
+        android:background="#AAA1F7"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-04"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="9:00"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Present"
+            android:height="20dp" />
+    </TableRow>
+
+    <TableRow
+        android:layout_marginTop="5dp"
+        android:id="@+id/row7Id"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-05"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="9:00"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Present"
+            android:height="20dp" />
+    </TableRow>
+    <TableRow
+        android:layout_marginTop="20dp"
+        android:id="@+id/row8Id"
+        android:background="#AAA1F7"
+        >
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="26-1-06"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="30dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="11:00"
+            android:height="20dp" />
+        <TextView
+            android:paddingRight="10dp"
+            android:paddingLeft="10dp"
+            android:textSize="16sp"
+            android:text="Half Day"
+            android:height="20dp" />
+    </TableRow>
+
+</TableLayout>
